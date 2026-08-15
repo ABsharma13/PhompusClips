@@ -110,7 +110,7 @@ subprocess.run([
 
 try:
     print("⏳ Loading Whisper model ('medium' multilingual) into memory...")
-    model = WhisperModel("medium", device=DEVICE, compute_type=COMPUTE_TYPE, cpu_threads=os.cpu_count())
+    model = WhisperModel("large", device=DEVICE, compute_type=COMPUTE_TYPE, cpu_threads=os.cpu_count())
     batched_model = BatchedInferencePipeline(model=model)
 
     print("⚡ Transcribing audio with word timestamps...")
